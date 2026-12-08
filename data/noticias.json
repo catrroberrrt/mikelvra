@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-08T00:59:08.067Z",
+  "updatedAt": "2026-12-08T22:50:22.584Z",
   "items": [
+    {
+      "title": "Perú fortalece su agenda de inversiones y reformas económicas en encuentro de alto nivel de la OCDE en París",
+      "url": "https://www.gob.pe/institucion/mef/noticias/1485750-peru-fortalece-su-agenda-de-inversiones-y-reformas-economicas-en-encuentro-de-alto-nivel-de-la-ocde-en-paris",
+      "source": "MEF",
+      "publishedAt": "",
+      "summary": ""
+    },
     {
       "title": "Fondo CRECER adjudica S/520,7 millones en garantías para las MYPE en sus primeras subastas",
       "url": "https://www.gob.pe/institucion/mef/noticias/1485135-fondo-crecer-adjudica-s-520-7-millones-en-garantias-para-las-mype-en-sus-primeras-subastas",
@@ -65,36 +72,15 @@
       "summary": ""
     },
     {
-      "title": "Resultados finales del cumplimiento de las Metas de los Indicadores del Tramo I del Convenio de Apoyo Presupuestario",
-      "url": "https://www.gob.pe/institucion/mef/noticias/1480485-resultados-finales-del-cumplimiento-de-las-metas-de-los-indicadores-del-tramo-i-del-convenio-de-apoyo-presupuestario",
-      "source": "MEF",
+      "title": "Emisión de certificados laborales gratuitos supera en 7,4 % el total de 2025 y alcanzaría los 8,2 millones este año",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1485708-emision-de-certificados-laborales-gratuitos-supera-en-7-4-el-total-de-2025-y-alcanzaria-los-8-2-millones-este-ano",
+      "source": "MTPE",
       "publishedAt": "",
       "summary": ""
     },
     {
       "title": "Gobierno inicia el pago del BonoMYPE a más de 25 mil microempresas para proteger el empleo formal",
       "url": "https://www.gob.pe/institucion/mtpe/noticias/1485282-gobierno-inicia-el-pago-del-bonomype-a-mas-de-25-mil-microempresas-para-proteger-el-empleo-formal",
-      "source": "MTPE",
-      "publishedAt": "",
-      "summary": ""
-    },
-    {
-      "title": "Ministro Sheput: &quot;Para reducir la informalidad en el Perú, debemos anticipar cómo cambiará el trabajo y tomar decisiones desde hoy&quot;",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484762-ministro-sheput-para-reducir-la-informalidad-en-el-peru-debemos-anticipar-como-cambiara-el-trabajo-y-tomar-decisiones-desde-hoy",
-      "source": "MTPE",
-      "publishedAt": "",
-      "summary": ""
-    },
-    {
-      "title": "BonoMYPE: hoy viernes 4 de diciembre vence el plazo para registrar o actualizar la cuenta donde se depositará el subsidio",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484592-bonomype-hoy-viernes-4-de-diciembre-vence-el-plazo-para-registrar-o-actualizar-la-cuenta-donde-se-depositara-el-subsidio",
-      "source": "MTPE",
-      "publishedAt": "",
-      "summary": ""
-    },
-    {
-      "title": "MTPE y FONDOEMPLEO firman convenio por S/ 1,8 millones para facilitar el acceso de personas con discapacidad al empleo formal",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484379-mtpe-y-fondoempleo-firman-convenio-por-s-1-8-millones-para-facilitar-el-acceso-de-personas-con-discapacidad-al-empleo-formal",
       "source": "MTPE",
       "publishedAt": "",
       "summary": ""
@@ -128,15 +114,29 @@
       "summary": ""
     },
     {
-      "title": "Segunda vuelta regional: trabajadores tendrán facilidades para votar y cumplir como miembros de mesa este domingo 6 de diciembre",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484035-segunda-vuelta-regional-trabajadores-tendran-facilidades-para-votar-y-cumplir-como-miembros-de-mesa-este-domingo-6-de-diciembre",
+      "title": "Ministro Sheput: &quot;Para reducir la informalidad en el Perú, debemos anticipar cómo cambiará el trabajo y tomar decisiones desde hoy&quot;",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484762-ministro-sheput-para-reducir-la-informalidad-en-el-peru-debemos-anticipar-como-cambiara-el-trabajo-y-tomar-decisiones-desde-hoy",
       "source": "MTPE",
       "publishedAt": "",
       "summary": ""
     },
     {
-      "title": "Ministerio de Trabajo premia a más de 40 empresas por sus buenas prácticas laborales",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484390-ministerio-de-trabajo-premia-a-mas-de-40-empresas-por-sus-buenas-practicas-laborales",
+      "title": "BonoMYPE: hoy viernes 4 de diciembre vence el plazo para registrar o actualizar la cuenta donde se depositará el subsidio",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484592-bonomype-hoy-viernes-4-de-diciembre-vence-el-plazo-para-registrar-o-actualizar-la-cuenta-donde-se-depositara-el-subsidio",
+      "source": "MTPE",
+      "publishedAt": "",
+      "summary": ""
+    },
+    {
+      "title": "MTPE y FONDOEMPLEO firman convenio por S/ 1,8 millones para facilitar el acceso de personas con discapacidad al empleo formal",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484379-mtpe-y-fondoempleo-firman-convenio-por-s-1-8-millones-para-facilitar-el-acceso-de-personas-con-discapacidad-al-empleo-formal",
+      "source": "MTPE",
+      "publishedAt": "",
+      "summary": ""
+    },
+    {
+      "title": "Segunda vuelta regional: trabajadores tendrán facilidades para votar y cumplir como miembros de mesa este domingo 6 de diciembre",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1484035-segunda-vuelta-regional-trabajadores-tendran-facilidades-para-votar-y-cumplir-como-miembros-de-mesa-este-domingo-6-de-diciembre",
       "source": "MTPE",
       "publishedAt": "",
       "summary": ""
