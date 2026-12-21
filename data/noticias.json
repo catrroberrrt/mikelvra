@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:32:31.430Z",
+  "updatedAt": "2026-12-21T20:37:04.346Z",
   "items": [
     {
       "title": "Gobierno aprueba transferencia de recursos para el Fondo Crecer y a FEDETUR ante el fenómeno El Niño",
@@ -11,6 +11,13 @@
     {
       "title": "Gobierno aprueba Plan Estratégico Multisectorial que contiene 23 medidas para impulsar la inclusión financiera al 2030",
       "url": "https://www.gob.pe/institucion/mef/noticias/1489364-gobierno-aprueba-plan-estrategico-multisectorial-que-contiene-23-medidas-para-impulsar-la-inclusion-financiera-al-2030",
+      "source": "MEF",
+      "publishedAt": "",
+      "summary": ""
+    },
+    {
+      "title": "Comunicado Nº 0001-2026-EF/52.01",
+      "url": "https://www.gob.pe/institucion/mef/noticias/1490880-comunicado-n-0001-2026-ef-52-01",
       "source": "MEF",
       "publishedAt": "",
       "summary": ""
@@ -65,9 +72,16 @@
       "summary": ""
     },
     {
-      "title": "MEF: Autorizan créditos suplementarios y transferencias por más de S/1 154 millones para emergencias FEN y atender la seguridad ciudadana",
-      "url": "https://www.gob.pe/institucion/mef/noticias/1482274-mef-autorizan-creditos-suplementarios-y-transferencias-por-mas-de-s-1-154-millones-para-emergencias-fen-y-atender-la-seguridad-ciudadana",
-      "source": "MEF",
+      "title": "Gobierno destina cerca de S/ 13 millones a más de 54 mil microempresas para proteger el empleo formal",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1490536-gobierno-destina-cerca-de-s-13-millones-a-mas-de-54-mil-microempresas-para-proteger-el-empleo-formal",
+      "source": "MTPE",
+      "publishedAt": "",
+      "summary": ""
+    },
+    {
+      "title": "Llamkasun Perú: Gobierno autoriza S/ 71 millones para financiar proyectos y generar miles de empleos temporales en 20 regiones",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1490361-llamkasun-peru-gobierno-autoriza-s-71-millones-para-financiar-proyectos-y-generar-miles-de-empleos-temporales-en-20-regiones",
+      "source": "MTPE",
       "publishedAt": "",
       "summary": ""
     },
@@ -81,27 +95,6 @@
     {
       "title": "Ministro Sheput: ampliar la legislatura permitiría debatir proyectos laborales pendientes ante el FEN, como restituir competencias a Sunafil",
       "url": "https://www.gob.pe/institucion/mtpe/noticias/1489800-ministro-sheput-ampliar-la-legislatura-permitiria-debatir-proyectos-laborales-pendientes-ante-el-fen-como-restituir-competencias-a-sunafil",
-      "source": "MTPE",
-      "publishedAt": "",
-      "summary": ""
-    },
-    {
-      "title": "MTPE y Agencia de Cooperación de Corea del Sur impulsan formación de técnicos peruanos para desarrollar la industria naval y manufacturera",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1489731-mtpe-y-agencia-de-cooperacion-de-corea-del-sur-impulsan-formacion-de-tecnicos-peruanos-para-desarrollar-la-industria-naval-y-manufacturera",
-      "source": "MTPE",
-      "publishedAt": "",
-      "summary": ""
-    },
-    {
-      "title": "Ministerio de Trabajo firma convenios para ampliar las oportunidades de empleo formal en ocho regiones del país",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1489430-ministerio-de-trabajo-firma-convenios-para-ampliar-las-oportunidades-de-empleo-formal-en-ocho-regiones-del-pais",
-      "source": "MTPE",
-      "publishedAt": "",
-      "summary": ""
-    },
-    {
-      "title": "Llamkasun Perú: Gobierno autoriza S/ 71 millones para financiar proyectos y generar miles de empleos temporales en 20 regiones",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1490361-llamkasun-peru-gobierno-autoriza-s-71-millones-para-financiar-proyectos-y-generar-miles-de-empleos-temporales-en-20-regiones",
       "source": "MTPE",
       "publishedAt": "",
       "summary": ""
@@ -121,6 +114,20 @@
       "summary": ""
     },
     {
+      "title": "MTPE y Agencia de Cooperación de Corea del Sur impulsan formación de técnicos peruanos para desarrollar la industria naval y manufacturera",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1489731-mtpe-y-agencia-de-cooperacion-de-corea-del-sur-impulsan-formacion-de-tecnicos-peruanos-para-desarrollar-la-industria-naval-y-manufacturera",
+      "source": "MTPE",
+      "publishedAt": "",
+      "summary": ""
+    },
+    {
+      "title": "Ministerio de Trabajo firma convenios para ampliar las oportunidades de empleo formal en ocho regiones del país",
+      "url": "https://www.gob.pe/institucion/mtpe/noticias/1489430-ministerio-de-trabajo-firma-convenios-para-ampliar-las-oportunidades-de-empleo-formal-en-ocho-regiones-del-pais",
+      "source": "MTPE",
+      "publishedAt": "",
+      "summary": ""
+    },
+    {
       "title": "Ministro Sheput: “Gobierno propone reordenar feriados 2027 sin reducir días de descanso y generar S/ 242 millones en beneficios económicos&quot;",
       "url": "https://www.gob.pe/institucion/mtpe/noticias/1489174-ministro-sheput-gobierno-propone-reordenar-feriados-2027-sin-reducir-dias-de-descanso-y-generar-s-242-millones-en-beneficios-economicos",
       "source": "MTPE",
@@ -130,13 +137,6 @@
     {
       "title": "El Niño: MTPE aprueba cambios a la Política Nacional de Seguridad y Salud en el Trabajo para reforzar la prevención laboral en las regiones",
       "url": "https://www.gob.pe/institucion/mtpe/noticias/1488960-el-nino-mtpe-aprueba-cambios-a-la-politica-nacional-de-seguridad-y-salud-en-el-trabajo-para-reforzar-la-prevencion-laboral-en-las-regiones",
-      "source": "MTPE",
-      "publishedAt": "",
-      "summary": ""
-    },
-    {
-      "title": "Ministro Juan Sheput impulsa acuerdos con gobernadores electos para que Sunafil recupere la fiscalización de microempresas en regiones",
-      "url": "https://www.gob.pe/institucion/mtpe/noticias/1488186-ministro-juan-sheput-impulsa-acuerdos-con-gobernadores-electos-para-que-sunafil-recupere-la-fiscalizacion-de-microempresas-en-regiones",
       "source": "MTPE",
       "publishedAt": "",
       "summary": ""
